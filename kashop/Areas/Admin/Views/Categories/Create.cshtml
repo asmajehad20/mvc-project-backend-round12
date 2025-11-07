@@ -1,0 +1,11 @@
+﻿@using kashop.Models
+@model Category
+
+<form asp-action="Store" asp-controller="Categories" asp-area="Admin">
+    <div class="form-group">
+        <label class="form-label" asp-for="Name"></label>
+        <input asp-for="Name" class="form-control" placeholder="Enter Category Name">
+        <span class="text-danger" asp-validation-for="Name"></span>
+    </div>
+    <button type="submit" class="btn btn-success mt-3">Create</button>
+</form>

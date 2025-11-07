@@ -1,0 +1,26 @@
+﻿@using kashop.Models
+@model List<Category> 
+
+<table class="table table-hover text-nowrap">
+    <thead>
+        <tr>
+            <th>ID</th>
+            <th>Name</th>
+            <th>Action</th>
+        </tr>
+    </thead>
+    <tbody>
+        @foreach(var item in Model)
+        {
+            <tr>
+                <td>@item.Id</td>
+                <td>@item.Name</td>
+                <td>
+                    <a href="#" class="btn btn-success mx-1">Details</a>
+                    <a href="Categories/Edit/@item.Id" class="btn btn-primary mx-1">Edit</a>
+                    <a href="Categories/Remove/@item.Id" class="btn btn-danger mx-1">Delete</a>
+                </td>
+            </tr>
+        }
+    </tbody>
+</table>

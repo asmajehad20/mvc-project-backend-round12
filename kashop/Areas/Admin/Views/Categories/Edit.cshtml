@@ -1,0 +1,12 @@
+﻿@using kashop.Models
+@model Category
+
+<form method="post" action="/Admin/Categories/Update">
+    <input type="hidden" name="id" value="@Model.Id" class="form-control" id="catId" >
+    <div class="form-group">
+        <label for="catName">Name</label>
+        <input type="text" name="Name" value="@Model.Name" class="form-control" id="catName" placeholder="Enter Category Name">
+        <span class="text-danger" asp-validation-for="Name"></span>
+    </div>
+    <button type="submit" class="btn btn-success mt-3">Update</button>
+</form>
